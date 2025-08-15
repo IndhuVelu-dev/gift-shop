@@ -1,0 +1,128 @@
+/* Custom styles for the gift shop homepage */
+
+/* Hide scrollbar for webkit browsers */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+/* Hero section background transitions */
+.hero-background {
+  transition: all 1000ms ease-in-out;
+}
+
+/* Hero content transitions */
+.hero-content {
+  transition: all 1000ms ease-in-out;
+}
+
+/* Occasion card hover effects */
+.occasion-card {
+  transition: all 300ms ease-in-out;
+}
+
+.occasion-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 25px 50px -12px var(--theme-shadow);
+}
+
+.occasion-card:hover .occasion-image {
+  transform: scale(1.1);
+}
+
+.occasion-image {
+  transition: transform 300ms ease-in-out;
+}
+
+.occasion-title {
+  transition: color 300ms ease-in-out;
+}
+
+.occasion-card:hover .occasion-title {
+  color: var(--theme-primary);
+}
+
+/* Navigation button hover effects */
+.nav-button {
+  transition: all 300ms ease-in-out;
+}
+
+.nav-button:hover {
+  transform: scale(1.1);
+}
+
+/* Category filter button transitions */
+.category-button {
+  transition: all 200ms ease-in-out;
+  touch-action: manipulation;
+  position: relative;
+  overflow: hidden;
+}
+
+.category-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.category-button:hover::before {
+  left: 100%;
+}
+
+.category-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.category-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Dot indicator transitions */
+.dot-indicator {
+  transition: all 300ms ease-in-out;
+}
+
+/* Shop now button transitions */
+.shop-now-button {
+  transition: background-color 200ms ease-in-out;
+}
+
+.shop-now-button:hover {
+  background-color: var(--theme-brown-dark);
+}
+
+/* Theme-based button styles */
+.btn-theme-primary {
+  background-color: var(--theme-primary);
+  color: white;
+  transition: all 200ms ease-in-out;
+}
+
+.btn-theme-primary:hover {
+  background-color: var(--theme-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px var(--theme-shadow);
+}
+
+/* Theme-based card hover effects */
+.card-theme-hover:hover {
+  border-color: var(--theme-primary);
+  box-shadow: 0 20px 25px -5px var(--theme-shadow);
+}
+
+/* Theme-based text hover effects */
+.text-theme-hover:hover {
+  color: var(--theme-primary);
+}

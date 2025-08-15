@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Theme Colors - Professional Brown Theme */
+  --theme-primary: #8B4513;      /* Saddle Brown */
+  --theme-primary-dark: #654321; /* Dark Brown */
+  --theme-primary-darker: #3E2723; /* Dark Brown */
+  --theme-primary-light: #A0522D; /* Sienna */
+  --theme-primary-lighter: #CD853F; /* Peru */
+  --theme-accent: #D2691E;       /* Chocolate */
+  --theme-accent-light: #DEB887; /* Burlywood */
+  --theme-text: #1f2937;         /* Gray-800 */
+  --theme-text-light: #6b7280;   /* Gray-500 */
+  --theme-background: #ffffff;    /* White */
+  --theme-background-alt: #f5f5f4; /* Stone-100 */
+  --theme-border: #d6d3d1;       /* Stone-300 */
+  --theme-shadow: rgba(139, 69, 19, 0.1);
+
+  /* Brown Colors for Gift Logo, Contact, and Shop Now */
+  --theme-brown: #8B4513;        /* Saddle Brown */
+  --theme-brown-dark: #654321;   /* Dark Brown */
+  --theme-brown-light: #A0522D;  /* Sienna */
+  --theme-brown-lighter: #CD853F; /* Peru */
+}
+
+::selection {
+  background: var(--theme-primary);
+  color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --theme-primary: #CD853F;
+    --theme-primary-dark: #A0522D;
+    --theme-primary-darker: #8B4513;
+    --theme-primary-light: #DEB887;
+    --theme-primary-lighter: #F5DEB3;
+    --theme-accent: #D2691E;
+    --theme-accent-light: #CD853F;
+    --theme-text: #f9fafb;
+    --theme-text-light: #d1d5db;
+    --theme-background: #0a0a0a;
+    --theme-background-alt: #1f2937;
+    --theme-border: #a8a29e;
+    --theme-shadow: rgba(205, 133, 63, 0.2);
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Theme Color Utility Classes */
+.text-theme-primary { color: var(--theme-primary); }
+.text-theme-primary-dark { color: var(--theme-primary-dark); }
+.text-theme-primary-darker { color: var(--theme-primary-darker); }
+.text-theme-primary-light { color: var(--theme-primary-light); }
+.text-theme-accent { color: var(--theme-accent); }
+
+.bg-theme-primary { background-color: var(--theme-primary); }
+.bg-theme-primary-dark { background-color: var(--theme-primary-dark); }
+.bg-theme-primary-darker { background-color: var(--theme-primary-darker); }
+.bg-theme-primary-light { background-color: var(--theme-primary-light); }
+.bg-theme-accent { background-color: var(--theme-accent); }
+.bg-theme-background-alt { background-color: var(--theme-background-alt); }
+
+.border-theme-primary { border-color: var(--theme-primary); }
+.border-theme-border { border-color: var(--theme-border); }
+
+.shadow-theme { box-shadow: 0 4px 6px -1px var(--theme-shadow); }
+.shadow-theme-lg { box-shadow: 0 10px 15px -3px var(--theme-shadow); }
+.shadow-theme-xl { box-shadow: 0 20px 25px -5px var(--theme-shadow); }
+
+.hover\:text-theme-primary:hover { color: var(--theme-primary); }
+.hover\:bg-theme-primary:hover { background-color: var(--theme-primary); }
+.hover\:border-theme-primary:hover { border-color: var(--theme-primary); }
+
+/* Brown Color Utility Classes */
+.text-theme-brown { color: var(--theme-brown); }
+.text-theme-brown-dark { color: var(--theme-brown-dark); }
+.text-theme-brown-light { color: var(--theme-brown-light); }
+.text-theme-brown-lighter { color: var(--theme-brown-lighter); }
+
+.bg-theme-brown { background-color: var(--theme-brown); }
+.bg-theme-brown-dark { background-color: var(--theme-brown-dark); }
+.bg-theme-brown-light { background-color: var(--theme-brown-light); }
+.bg-theme-brown-lighter { background-color: var(--theme-brown-lighter); }
+
+.hover\:bg-theme-brown-dark:hover { background-color: var(--theme-brown-dark); }
+.hover\:text-theme-brown:hover { color: var(--theme-brown); }
